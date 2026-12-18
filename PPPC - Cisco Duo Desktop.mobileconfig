@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://apple.com">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDescription</key>
+			<string>Configures TCC Privacy Preferences for Cisco Duo Desktop on macOS 15+</string>
+			<key>PayloadDisplayName</key>
+			<string>PPPC - Cisco Duo Desktop</string>
+			<key>PayloadIdentifier</key>
+			<string>com.duo.desktop.pppc.payload.A1B2C3D4-1111-2222-3333-444455556666</string>
+			<key>PayloadOrganization</key>
+			<string>IT Administration</string>
+			<key>PayloadType</key>
+			<string>com.apple.TCC.configuration-profile-policy</string>
+			<key>PayloadUUID</key>
+			<string>A1B2C3D4-1111-2222-3333-444455556666</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>Services</key>
+			<dict>
+				<key>AppleEvents</key>
+				<array>
+					<dict>
+						<key>AEReceiverCodeRequirement</key>
+						<string>identifier "com.apple.systemevents" and anchor apple</string>
+						<key>AEReceiverIdentifier</key>
+						<string>com.apple.systemevents</string>
+						<key>AEReceiverIdentifierType</key>
+						<string>bundleID</string>
+						<key>Authorization</key>
+						<string>Allow</string>
+						<key>CodeRequirement</key>
+						<string>identifier "com.duosecurity.duo-device-health" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = FNN8Z5JMFP</string>
+						<key>Comment</key>
+						<string>Allow Duo Desktop to send AppleEvents to System Events</string>
+						<key>Identifier</key>
+						<string>com.duosecurity.duo-device-health</string>
+						<key>IdentifierType</key>
+						<string>bundleID</string>
+						<key>StaticCode</key>
+						<false/>
+					</dict>
+				</array>
+				<key>BluetoothAlways</key>
+				<array>
+					<dict>
+						<key>Authorization</key>
+						<string>AllowStandardUserToSetSystemService</string>
+						<key>CodeRequirement</key>
+						<string>identifier "com.duosecurity.duo-device-health" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = FNN8Z5JMFP</string>
+						<key>Comment</key>
+						<string>Allow standard users to approve Bluetooth for Duo Proximity Verification</string>
+						<key>Identifier</key>
+						<string>com.duosecurity.duo-device-health</string>
+						<key>IdentifierType</key>
+						<string>bundleID</string>
+						<key>StaticCode</key>
+						<false/>
+					</dict>
+				</array>
+				<key>SystemPolicyAllFiles</key>
+				<array>
+					<dict>
+						<key>Authorization</key>
+						<string>Allow</string>
+						<key>CodeRequirement</key>
+						<string>identifier "com.duosecurity.duo-device-health" and anchor apple generic and certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = FNN8Z5JMFP</string>
+						<key>Comment</key>
+						<string>Allow Duo Desktop Full Disk Access for Device Health checks</string>
+						<key>Identifier</key>
+						<string>com.duosecurity.duo-device-health</string>
+						<key>IdentifierType</key>
+						<string>bundleID</string>
+						<key>StaticCode</key>
+						<false/>
+					</dict>
+				</array>
+			</dict>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>PPPC Permissions for Cisco Duo Desktop</string>
+	<key>PayloadDisplayName</key>
+	<string>PPPC - Cisco Duo Desktop</string>
+	<key>PayloadIdentifier</key>
+	<string>com.duo.desktop.pppc.profile.F9E8D7C6-1111-2222-3333-444455556666</string>
+	<key>PayloadOrganization</key>
+	<string>IT Administration</string>
+	<key>PayloadRemovalDisallowed</key>
+	<true/>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>F9E8D7C6-1111-2222-3333-444455556666</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
